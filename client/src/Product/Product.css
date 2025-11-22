@@ -1,0 +1,72 @@
+.card {
+  width: 280px;
+  background: #fdf5e6;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s ease-in-out;
+  margin: 10px;
+  margin-top: 30px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+  min-height: 40px;
+}
+
+.card p {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  color: #444;
+}
+
+.card button {
+  width: 100%;
+  padding: 10px 0;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+/* Details Button */
+.card button:nth-child(4) {
+  background: #eeeeee;
+  color: #333;
+}
+
+.card button:nth-child(4):hover {
+  background: #dddddd;
+}
+
+/* Add to Cart Button */
+.card button:nth-child(5) {
+  background: #ff9800;
+  color: #fff;
+}
+
+.card button:nth-child(5):hover {
+  background: #e68900;
+}

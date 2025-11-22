@@ -1,0 +1,18 @@
+.middle-section {
+  width: 100%;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #f8f8f8, #eaeaea);
+  text-align: center;
+  border-bottom: 2px solid #ccc;
+}
+
+.middle-section h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.middle-section p {
+  font-size: 18px;
+  color: #555;
+}
